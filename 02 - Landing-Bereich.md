@@ -1,4 +1,4 @@
-Der Landing Bereich besteht aus 2 Teilen:
+2 Bereiche:
 * Großes Bild
 * Einführungstext
 
